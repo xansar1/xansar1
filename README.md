@@ -17,5 +17,6 @@ Python | Pandas | Scikit-learn | NLP | Streamlit | SQL | Git | Flask
 - Production-ready ML projects
 
 ## 📫 Connect
-LinkedIn: your-link
+LinkedIn: https://www.linkedin.com/in/muhammed-ansar-97952b255
+
 Portfolio: your-link
