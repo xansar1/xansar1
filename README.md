@@ -8,6 +8,14 @@ Freelancer in Thrissur, Kerala, working with clients anywhere.
 
 ## Data science
 
+### Class marks
+
+Can a trained model find students who will leave college better than a simple list? Tested on real students it had never seen: with 30 talks for every 100 students, the model finds 71 of 100 leavers and a sorted list 69. The app says so openly. It also has a tool for teachers: upload a mark list, see who needs help and why, and make a report for every parent.
+
+[![Leavers found by the model, by a simple list and by chance](pictures/class-marks.png)](https://class-marks.streamlit.app/who-leaves)
+
+**[Open the live app](https://class-marks.streamlit.app)** or [read the code](https://github.com/xansar1/class-marks)
+
 ### Next-hour traffic forecast
 
 How many vehicles will pass on a US highway in the next hour? On months it had never seen, the model was off by 147 vehicles on average. Repeating the same hour of last week was off by 350.
@@ -21,7 +29,6 @@ How many vehicles will pass on a US highway in the next hour? On months it had n
 | Project | What it does | Built with |
 | --- | --- | --- |
 | [FraudShield AI](https://github.com/xansar1/fraudshield-ai) | Compares two fraud models, tunes the alert level and serves live scores, on simulated payments | scikit-learn, FastAPI |
-| [Academic Intelligence](https://github.com/xansar1/academic-intelligence-v2) | Student results dashboard with a tested model, on 960 invented students | scikit-learn, Streamlit |
 | [Resume Evidence Explorer](https://github.com/xansar1/Ai-resume-screening) | Finds the skills a resume really mentions and shows the sentence, without scoring people | TF-IDF, Streamlit |
 
 **Tools:** Python, SQL, pandas, NumPy, scikit-learn, Matplotlib, Streamlit, FastAPI
